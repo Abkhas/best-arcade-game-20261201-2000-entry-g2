@@ -67,7 +67,6 @@ function copyTree(from: string, to: string): number {
 /** Copy the entry, then write the dossier the gate will rebuild. */
 function hand(): void {
   mkdirSync(OUT, { recursive: true, mode: DIR_MODE });
-  chmodSync(OUT, DIR_MODE);
 
   const gameFiles = copyTree(join(ROOT, 'game'), join(OUT, 'game'));
   const shots = copyTree(join(ROOT, 'screenshots'), join(OUT, 'screenshots'));
