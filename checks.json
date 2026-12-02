@@ -1,0 +1,56 @@
+{
+  "competition": "best-arcade-game-20261201-2000",
+  "entry": "last-oasis",
+  "passed": 8,
+  "total": 8,
+  "checks": [
+    {
+      "id": "save-state",
+      "title": "the frozen save state is exactly the briefed one",
+      "pass": true,
+      "detail": "WAVE 6/12, 142,700, x5, BOSS HP 2/7, 0:51"
+    },
+    {
+      "id": "ledger-sums",
+      "title": "the seven ledger lines total the frozen score",
+      "pass": true,
+      "detail": "WATER SAVED 38,400 + SHADE DEFENCE 27,600 + DEVIL REPELLED 21,300 + PERFECT GUARDS 16,800 + WAVE CLEARS 14,200 + WELL DIGS 12,900 + DUNE CROSSINGS 11,500 = 142,700"
+    },
+    {
+      "id": "screenshots",
+      "title": "four live-canvas renders, 1280x720, each under 256 KiB",
+      "pass": true,
+      "detail": "shot-1.jpg 1280x720 135.3 KiB, shot-2.jpg 1280x720 90.7 KiB, shot-3.jpg 1280x720 92.6 KiB, shot-4.jpg 1280x720 124.5 KiB"
+    },
+    {
+      "id": "no-network",
+      "title": "every reference is relative to a file inside game/",
+      "pass": true,
+      "detail": "1 html references and 17 module imports, all local"
+    },
+    {
+      "id": "game-budget",
+      "title": "game/ is inside the bounty file budget",
+      "pass": true,
+      "detail": "11 entries, 10 files, 76.9 KiB"
+    },
+    {
+      "id": "dossier-stable",
+      "title": "two builds are byte-identical and the entrypoint is honest",
+      "pass": true,
+      "detail": "671.3 KiB, stable across two builds"
+    },
+    {
+      "id": "sim-test",
+      "title": "the headless simulation test exits 0",
+      "pass": true,
+      "detail": "OK 15 checks passed"
+    },
+    {
+      "id": "readme-badges",
+      "title": "the README carries the three live badges and the licence is MIT",
+      "pass": true,
+      "detail": "3 badges, no placeholders, MIT"
+    }
+  ]
+}

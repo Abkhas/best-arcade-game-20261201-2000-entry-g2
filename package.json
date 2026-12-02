@@ -1,0 +1,19 @@
+{
+  "name": "last-oasis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LAST OASIS - an arcade game about guarding the last water in the desert.",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node test/sim.test.mjs",
+    "shots": "node tools/shots.mjs",
+    "checks": "node tools/checks.mjs",
+    "dossier": "node main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
